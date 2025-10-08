@@ -26,9 +26,9 @@ param(
 )
 
 # ===== Graph app-only auth (cert) =====
-$TenantId  = "ee4816c7-e2a0-487f-85bd-5fd51b3c8fb9"
-$ClientId  = "43a324ef-6eb7-4c67-8682-ecfad4ff59cb"
-$CertThumb = "084DC11FD41466E1E7969AD18DC0513EE1EA10C8"
+$TenantId  = ""
+$ClientId  = ""
+$CertThumb = ""
 
 Import-Module Microsoft.Graph -ErrorAction SilentlyContinue
 Connect-MgGraph -TenantId $TenantId -ClientId $ClientId -CertificateThumbprint $CertThumb
@@ -471,3 +471,4 @@ try {
 # Persist state
 # ----------------------------
 Set-State $currentMap
+
